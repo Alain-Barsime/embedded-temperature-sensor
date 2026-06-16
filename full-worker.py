@@ -14,6 +14,8 @@ MQTT_TOPIC = "sensor/temperature"
 MQTT_USERNAME = "user266"
 MQTT_PASSWORD = "R7K@!ZQ2"
 
+#24057 is the port
+
 
 client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 
